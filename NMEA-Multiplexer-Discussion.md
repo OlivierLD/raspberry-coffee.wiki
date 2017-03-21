@@ -5,6 +5,7 @@ Node-RED is based on NodeJS, and as such, is using JavaScript.
 
 There are several NodeJS modules to read and write the data we are interested in.
 For example, there is an `npm` module named `serialport` that knows how to read data from a Serial Port.
+Other modules like `i2c-bus`, `onoff` are also very useful.
 
 It would be interesting to see is that was possible o reproduce in JavaScript (on Node-RED) the features we provide here in Java. The way to read and write would be implemented as Custom Functions in Node-RED, and the Node-RED designer could be used to create particular instances of the Multiplexer.
 
