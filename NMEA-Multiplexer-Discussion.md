@@ -13,7 +13,8 @@ I'll look into it..., more soon, here.
 
 ## March 21, 2017.
 
-There is an `npm` module that fits `Node-RED` that reads a Serial Port, 100% OK with a GPS.
+There is an `npm` module that fits `Node-RED` that reads a Serial Port, 100% OK with a GPS,
 [node-red-node-serialport](https://www.npmjs.com/package/node-red-node-serialport).
+Now we need to see where to put the parser.
 
 
