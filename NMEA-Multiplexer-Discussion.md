@@ -9,6 +9,8 @@ Other modules like `i2c-bus`, `onoff` are also very useful.
 
 It would be interesting to see is that was possible o reproduce in JavaScript (on Node-RED) the features we provide here in Java. The way to read and write would be implemented as Custom Functions in Node-RED, and the Node-RED designer could be used to create particular instances of the Multiplexer.
 
+"Small" drawback though..., I'm still not able to run `NodeJS` (nor `Node-RED`) on a Raspberry Pi Zero...
+
 I'll look into it..., more soon, here.
 
 ## March 21, 2017.
