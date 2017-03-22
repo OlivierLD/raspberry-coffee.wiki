@@ -17,7 +17,7 @@ I'll look into it..., more soon, here.
 There is an `npm` module that fits `Node-RED` that reads a Serial Port, 100% OK with a GPS,
 [node-red-node-serialport](https://www.npmjs.com/package/node-red-node-serialport).
 
-There iks a sample flow in the `node-red` directory of the `NMEA.Multiplexer` project.
+There is a sample flow in the `node-red` directory of the `NMEA.Multiplexer` project.
 
 Now we need to see where to put the parser.
 On the rendering side, this is not what Node-RED is designed for, obviously. The question would be to know how to render data as on the Character Console (or even simply the console), the SSD1306 oled display, etc.
